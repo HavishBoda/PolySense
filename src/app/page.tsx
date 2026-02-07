@@ -24,7 +24,7 @@ const handleLeagueClick = (league: string) => {
           Welcome to PolySense
         </h1>
         <p className="text-center text-gray-600 mb-12">
-          Select a league to view markets
+          Select a league to view market insights
         </p>
         
         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
